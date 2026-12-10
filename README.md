@@ -13,6 +13,11 @@ An end-to-end exploratory data analysis of **8,531 personal chess games** across
 * **First-Move Advantage Appears in Structured Formats:** Playing White yields a **+4.45%** win-rate edge in Blitz (`49.74%` vs. `45.29%`) and **+4.83%** in Rapid (`54.32%` vs. `49.49%`), while Bullet (`-4.34%`) and Daily (`-0.29%`) show no White advantage.
 * **11-Year Rating Progression:** Grew from initial ratings below `1,000` ELO in 2015–2016 to peaks of **1,647** in Rapid (`1,634` current), **1,534** in Blitz (`1,288` current), and **1,365** in Bullet (`991` current).
 
+* Tech Stack & AI-Assisted Workflow
+Tools: Python, pandas, requests, matplotlib, seaborn, Jupyter Notebook.
+
+AI Collaboration & Quality Control: AI assistance was used to accelerate API pagination, data transformation boilerplate, and visualization styling, while every step was validated against raw outputs—including catching and fixing a monthly string-index ordering artifact in the time-series rating chart (documented in docs/ai_workflow_log.md).
+
 ## Visual Highlights
 
 ![Loss Reasons by Time Control](images/loss_reasons_by_time_control.png)
