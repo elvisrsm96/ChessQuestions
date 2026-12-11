@@ -1,7 +1,3 @@
-# ChessQuestions
-First repository to work in, asking some questions about chess. I'm going to use all the aknowledge adquire during the course Data Science IBM Fundations by Coursera. Also I'm going to be helped but AI due that is a great tool to help and save time.
-
-
 # Chess.com Personal Performance Analysis (2015–2026)
 
 An end-to-end exploratory data analysis of **8,531 personal chess games** across **139 monthly archives** pulled from the public Chess.com API, investigating how time controls, piece color, and long-term practice shape win rates and loss mechanisms.
