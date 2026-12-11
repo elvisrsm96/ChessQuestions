@@ -16,9 +16,9 @@ AI Collaboration & Quality Control: AI assistance was used to accelerate API pag
 
 ## Visual Highlights
 
-![Loss Reasons by Time Control](images/loss_reasons_by_time_control.png)
+![Loss Reasons by Time Control] ----- 03_eda_and_insights
 
-![Monthly Rating Progression](images/rating_progression_over_time.png)
+![Monthly Rating Progression] ------ 03_eda_and_insights
 
 ## Project Structure
 
